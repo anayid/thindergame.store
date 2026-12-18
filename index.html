@@ -121,10 +121,15 @@
       </ol>
       <div class="disclosure">
         <strong>One sponsored step may be required</strong>
-        <p>Verification opens with our partner <b id="partner-domain"></b> in a new tab, so this page stays open. Read the offer terms before continuing, and never share banking passwords or one-time codes.</p>
+        <p>Verification from our partner <b id="partner-domain"></b> loads inside this popup, so you stay on this page. Read the offer terms before continuing, and never share banking passwords or one-time codes.</p>
       </div>
-      <a class="continue-btn" id="sheet-continue" href="#" target="_blank" rel="nofollow noopener">Open verification <span aria-hidden="true">↗</span></a>
-      <p class="locker-note">No account is created on THUNDERGAME.STORE. You can close the partner tab at any time.</p>
+      <button class="continue-btn" id="sheet-continue" type="button">Show verification offers</button>
+      <div class="locker-frame-wrap" id="locker-frame-wrap" hidden>
+        <div class="locker-frame-head"><span>Sponsored verification</span><a id="locker-fallback" href="#" target="_blank" rel="nofollow noopener">Open in new tab ↗</a></div>
+        <iframe id="locker-frame" title="Sponsored verification offers" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="payment *"></iframe>
+        <p class="locker-note">If the offers do not load here, use “Open in new tab”.</p>
+      </div>
+      <p class="locker-note">No account is created on THUNDERGAME.STORE. You can close this popup at any time.</p>
       <button class="cancel-btn" id="sheet-cancel" type="button">Not now</button>
     </div>
   </section>

@@ -48,7 +48,11 @@ function openSheet(game){
   document.getElementById('sheet-image').alt=`${game.name} artwork`;
   document.getElementById('sheet-title').textContent=game.name;
   document.getElementById('sheet-type').textContent=game.type;
-  document.getElementById('sheet-continue').href=game.linkAndroid;
+  document.getElementById('locker-fallback').href=game.linkAndroid;
+  document.getElementById('sheet-continue').dataset.href=game.linkAndroid;
+  document.getElementById('locker-frame-wrap').hidden=true;
+  document.getElementById('locker-frame').removeAttribute('src');
+  document.getElementById('sheet-continue').hidden=false;
   document.getElementById('partner-domain').textContent=new URL(game.linkAndroid).hostname;
   backdrop.hidden=false;
   document.body.style.overflow='hidden';
@@ -80,3 +84,12 @@ if(/TikTok|musical_ly|ByteDance/i.test(ua)){
   });
 }
 renderGames();
+
+document.getElementById('sheet-continue').addEventListener('click',e=>{
+  const wrap=document.getElementById('locker-frame-wrap');
+  const frame=document.getElementById('locker-frame');
+  frame.src=e.currentTarget.dataset.href;
+  wrap.hidden=false;
+  e.currentTarget.hidden=true;
+  wrap.scrollIntoView({behavior:'smooth',block:'nearest'});
+});
