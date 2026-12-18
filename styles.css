@@ -99,3 +99,11 @@ footer p{max-width:520px;margin:14px auto}footer nav{display:flex;justify-conten
 .locker-steps .done{color:#d9f99d}.locker-steps .done span{background:rgba(163,230,53,.16);border-color:rgba(163,230,53,.4)}
 .locker-steps .current{color:#fff}.locker-steps .current span{background:linear-gradient(135deg,var(--lime),var(--cyan));color:#07111f;border:0;box-shadow:0 8px 22px rgba(34,211,238,.28)}
 .locker-note{text-align:center;color:#7f8bb3;font-size:.78rem;margin-top:11px}
+
+/* Embedded locker offers */
+.continue-btn{width:100%;border:0;cursor:pointer}
+.locker-frame-wrap{margin-top:14px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+.locker-frame-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 13px;background:#0b1020;color:#dbe4ff;font-size:.82rem;font-weight:850}
+.locker-frame-head a{color:var(--cyan);white-space:nowrap}
+#locker-frame{display:block;width:100%;height:min(68dvh,640px);border:0;background:#fff}
+.locker-frame-wrap .locker-note{padding:10px 12px;background:#0b1020;margin:0}
