@@ -107,3 +107,14 @@ footer p{max-width:520px;margin:14px auto}footer nav{display:flex;justify-conten
 .locker-frame-head a{color:var(--cyan);white-space:nowrap}
 #locker-frame{display:block;width:100%;height:min(68dvh,640px);border:0;background:#fff}
 .locker-frame-wrap .locker-note{padding:10px 12px;background:#0b1020;margin:0}
+
+/* Compact locker popup */
+[hidden]{display:none!important}
+.sheet{max-width:520px}
+.sheet-media{aspect-ratio:16/6}
+.sheet-body{padding:16px}
+.sheet-body h2{font-size:1.25rem;margin:0 0 6px}
+.sheet-sub{color:var(--muted);font-size:.85rem;margin-bottom:14px}
+.sheet-sub b{color:#dbe4ff}
+#locker-frame{height:min(66dvh,600px)}
+.cancel-btn{min-height:44px}
