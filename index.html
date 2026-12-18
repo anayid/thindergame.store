@@ -111,14 +111,20 @@
     <button class="sheet-close" id="sheet-close" type="button" aria-label="Close">×</button>
     <div class="sheet-media"><img id="sheet-image" alt=""><span id="sheet-type"></span></div>
     <div class="sheet-body">
-      <p class="kicker">Android listing</p>
+      <p class="kicker">Download verification</p>
       <h2 id="sheet-title"></h2>
       <div class="sheet-meta"><span>Android</span><span>External partner link</span><span>Sponsored step may apply</span></div>
+      <ol class="locker-steps" aria-label="Download steps">
+        <li class="done"><span>✓</span>Game selected</li>
+        <li class="current"><span>2</span>Partner verification</li>
+        <li><span>3</span>Return here</li>
+      </ol>
       <div class="disclosure">
-        <strong>Before you continue</strong>
-        <p>The next page is run by a third-party partner and may ask you to complete a sponsored offer or verification. Read the terms, check what is promised, and never share banking passwords or one-time codes.</p>
+        <strong>One sponsored step may be required</strong>
+        <p>Verification opens with our partner <b id="partner-domain"></b> in a new tab, so this page stays open. Read the offer terms before continuing, and never share banking passwords or one-time codes.</p>
       </div>
-      <a class="continue-btn" id="sheet-continue" href="#" rel="nofollow noopener">Continue to partner <span aria-hidden="true">→</span></a>
+      <a class="continue-btn" id="sheet-continue" href="#" target="_blank" rel="nofollow noopener">Open verification <span aria-hidden="true">↗</span></a>
+      <p class="locker-note">No account is created on THUNDERGAME.STORE. You can close the partner tab at any time.</p>
       <button class="cancel-btn" id="sheet-cancel" type="button">Not now</button>
     </div>
   </section>

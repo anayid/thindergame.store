@@ -49,6 +49,7 @@ function openSheet(game){
   document.getElementById('sheet-title').textContent=game.name;
   document.getElementById('sheet-type').textContent=game.type;
   document.getElementById('sheet-continue').href=game.linkAndroid;
+  document.getElementById('partner-domain').textContent=new URL(game.linkAndroid).hostname;
   backdrop.hidden=false;
   document.body.style.overflow='hidden';
   document.getElementById('sheet-close').focus();

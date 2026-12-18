@@ -89,3 +89,13 @@ footer p{max-width:520px;margin:14px auto}footer nav{display:flex;justify-conten
   .ad-slot{margin-inline:28px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Locker popup */
+.sheet-backdrop{align-items:center;justify-content:center;padding:14px}
+.sheet{border-radius:28px;max-height:94dvh}
+.locker-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;list-style:none;margin:0 0 15px}
+.locker-steps li{display:grid;justify-items:center;gap:6px;text-align:center;color:#7f8bb3;font-size:.72rem;font-weight:800;line-height:1.25}
+.locker-steps span{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.05)}
+.locker-steps .done{color:#d9f99d}.locker-steps .done span{background:rgba(163,230,53,.16);border-color:rgba(163,230,53,.4)}
+.locker-steps .current{color:#fff}.locker-steps .current span{background:linear-gradient(135deg,var(--lime),var(--cyan));color:#07111f;border:0;box-shadow:0 8px 22px rgba(34,211,238,.28)}
+.locker-note{text-align:center;color:#7f8bb3;font-size:.78rem;margin-top:11px}
